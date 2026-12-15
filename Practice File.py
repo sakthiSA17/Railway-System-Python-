@@ -95,7 +95,7 @@ elif AVG >50:
     print("GRADE","C")
 else:
     print("GRADE","F")'''
-
+'''
 a=21
 if a%2==0:
     print("even")
@@ -131,4 +131,4 @@ citizen="India"
 if age>=18 and citizen=="India":
     print("Eligble to Vote ")
 else:
-    print("NoT Eligle Given")
+    print("NoT Eligle Given")'''
